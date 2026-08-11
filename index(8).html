@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reem Aldeeb | Instructional Designer & Learning Experience Designer</title>
+<meta name="description" content="Portfolio of Reem Aldeeb — Instructional Designer and Learning Experience Designer.">
+<style>
+:root{
+  --ink:#111111; --muted:#666666; --paper:#f6f6f6; --card:#ffffff; --line:#dedede;
+  --accent:#7a1f3d; --accent-2:#9e3d5f; --soft:#f7ecef; --shadow:0 16px 40px rgba(24,33,47,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; position:relative; overflow-x:hidden;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink); background:linear-gradient(180deg,#fff 0%,#f8f8f8 52%,#eee 100%); line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(255,255,255,.86);border-bottom:1px solid rgba(222,222,222,.92)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+.brand{font-weight:800;letter-spacing:-.02em}.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:20px;align-items:center;font-size:14px;color:#444}
+.nav-links a{padding:8px 0}.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+.pill{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff}
+.pill.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hero{padding:88px 0 58px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+.eyebrow{display:inline-flex;color:var(--accent);background:var(--soft);padding:8px 12px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.02em}
+h1{font-size:clamp(48px,7vw,84px);line-height:.98;letter-spacing:-.055em;margin:20px 0 22px}
+h2{font-size:38px;letter-spacing:-.035em;margin:0 0 18px} h3{letter-spacing:-.02em}
+.lead{font-size:20px;color:#444;max-width:760px}
+.hero-card,.panel,.card{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px rgba(24,33,47,.05)}
+.hero-card{padding:28px}.panel{padding:28px}.card{padding:24px}
+.section{padding:68px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}
+.section-head p{max-width:620px;color:var(--muted);margin:0}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.timeline{display:grid;gap:18px}
+.role{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;transition:.2s ease}
+.role:hover,.card:hover{border-color:var(--accent);background:#fbf4f6;box-shadow:0 18px 42px rgba(122,31,61,.14);transform:translateY(-3px)}
+.role-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:10px}
+.company{font-weight:800;color:var(--accent)} .date{color:#666;font-size:14px}
+.role h3{font-size:24px;margin:4px 0 10px}.role ul{margin:12px 0 0;padding-left:20px;color:#444}
+.role li{margin:7px 0}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.chip{padding:8px 11px;border-radius:999px;background:#f1f1f1;color:#444;font-size:13px}
+.cert{display:flex;flex-direction:column;justify-content:space-between;min-height:180px}
+.cert .issuer{color:var(--accent);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.cert h3{font-size:22px;margin:10px 0}
+.cert .meta{color:#666;font-size:14px}
+.project{cursor:pointer;transition:.2s ease}
+.project:hover{border-color:var(--accent);background:#fbf4f6;box-shadow:0 18px 42px rgba(122,31,61,.15);transform:translateY(-4px)}
+.project .tag{font-size:12px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.05em}
+.project h3{font-size:24px;margin:8px 0 10px}
+.project p{color:#666}
+.footer{padding:58px 0 76px;color:#666}.footer-inner{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.data-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(circle at 12% 18%,rgba(122,31,61,.055),transparent 24%),radial-gradient(circle at 84% 38%,rgba(122,31,61,.04),transparent 22%)}
+.data-bg svg{width:100%;height:100%;opacity:.58}
+.data-line{fill:none;stroke:#7a1f3d;stroke-width:1.15;stroke-dasharray:5 13;opacity:.17;animation:dataFlow 18s linear infinite}
+.data-line.slow{animation-duration:27s;opacity:.10}.data-line.fast{animation-duration:13s;opacity:.13}
+.data-node{fill:#7a1f3d;opacity:.16;animation:nodePulse 4.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes dataFlow{to{stroke-dashoffset:-360}}@keyframes nodePulse{0%,100%{opacity:.08;transform:scale(.8)}50%{opacity:.28;transform:scale(1.18)}}
+@media(prefers-reduced-motion:reduce){.data-line,.data-node{animation:none}.data-bg svg{opacity:.26}}
+@media(max-width:900px){.hero-grid,.grid-2,.grid-3{grid-template-columns:1fr}.nav-links{gap:12px}.nav-links a:not(.pill){display:none}}
+@media(max-width:560px){.wrap{width:min(100% - 24px,1180px)}h1{font-size:52px}.section-head{display:block}.section-head p{margin-top:10px}}
+
+section[id]{scroll-margin-top:92px}
+.site-section{padding:72px 0}
+.site-section + .site-section{border-top:1px solid rgba(222,222,222,.75)}
+.nav-links a.active-link{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="data-bg" aria-hidden="true">
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+<path class="data-line" d="M-80 170 C210 70 330 290 610 190 S1030 70 1520 210"/>
+<path class="data-line slow" d="M-100 520 C190 350 390 610 690 470 S1110 330 1540 520"/>
+<path class="data-line fast" d="M20 800 C250 650 450 810 720 680 S1110 570 1480 700"/>
+<path class="data-line slow" d="M210 -50 C150 210 410 270 350 520 S430 800 610 970"/>
+<path class="data-line" d="M1120 -80 C990 190 1230 320 1080 540 S1050 790 1310 980"/>
+<circle class="data-node" cx="120" cy="150" r="4"/><circle class="data-node" cx="360" cy="220" r="5"/>
+<circle class="data-node" cx="650" cy="180" r="4"/><circle class="data-node" cx="970" cy="130" r="5"/>
+<circle class="data-node" cx="1280" cy="170" r="4"/><circle class="data-node" cx="210" cy="470" r="4"/>
+<circle class="data-node" cx="590" cy="500" r="5"/><circle class="data-node" cx="900" cy="430" r="4"/>
+<circle class="data-node" cx="1230" cy="470" r="5"/><circle class="data-node" cx="310" cy="740" r="4"/>
+<circle class="data-node" cx="760" cy="670" r="5"/><circle class="data-node" cx="1160" cy="640" r="4"/>
+</svg>
+</div>
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#home">Reem <span>Aldeeb</span></a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#about">About</a>
+      <a class="pill" href="mailto:reemmaldeeb@gmail.com">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Instructional Design • LXD • Learning Strategy</div>
+      <h1>I design solutions that turn learning into a journey of growth, clarity, and performance.</h1>
+      <p class="lead">I create learning experiences that help people understand, practice, and apply what matters. My work combines instructional design, learning experience design, knowledge management, analytics, and performance consulting to turn business needs into practical learning journeys.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+        <a class="pill primary" href="#work">View my work</a>
+        <a class="pill" href="#contact">Let’s connect</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="eyebrow">Portfolio</div>
+      <h3 style="font-size:26px">Instructional design with a business lens</h3>
+      <p style="color:#666">Explore case studies, certifications, tools, and the design approach behind my work.</p>
+      <div class="chips"><span class="chip">ADDIE</span><span class="chip">LXD</span><span class="chip">Learning Analytics</span><span class="chip">AI-enabled Learning</span></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="work" class="site-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">Selected Work</div><h2>Learning solutions & case studies</h2></div>
+      <p>A selection of learning, performance, knowledge, and capability solutions I have designed and supported.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card project"><div class="tag">Simulation • Knowledge Management</div><h3>Knowledge Base Navigation Training</h3><p>I designed simulation-based knowledge-base training using realistic search scenarios and repeated hands-on practice to build learner confidence, independence, and faster information retrieval.</p></div>
+      <div class="card project"><div class="tag">AI • QA • Capability Building</div><h3>AI Agent Quality Auditing & QA Enablement</h3><p>I worked on AI-response quality auditing and designed learning for QA reviewers around tone, personalization, and knowledge accuracy to build a more consistent AI-evaluation capability across the team.</p></div>
+      <div class="card project"><div class="tag">Onboarding • Curriculum • Figma</div><h3>HR New-Hire Induction Program</h3><p>I designed a structured first-day induction journey covering culture, policy, salary cycle, escalation paths, and product foundations to create a more consistent and engaging onboarding experience.</p></div>
+      <div class="card project"><div class="tag">LXD • Knowledge Transfer • Succession</div><h3>Trainer-to-Trainer Knowledge Transfer</h3><p>I transformed trainer-held knowledge into a sequenced learning journey and coached another trainer through content mastery and delivery to strengthen knowledge continuity and trainer readiness.</p></div>
+      <div class="card project"><div class="tag">Role Design • Coaching • ILT</div><h3>SME Onboarding & Role-Readiness Training</h3><p>I designed SME role-readiness training covering role clarity, coaching, communication, support etiquette, and scenario practice to create a more consistent standard for supporting learners during nesting.</p></div>
+      <div class="card project"><div class="tag">Analytics • Performance Consulting</div><h3>Training Performance Analytics & Reporting</h3><p>I built training analytics and reporting across productivity, quality, and learning outcomes to turn performance data into targeted learning interventions and leadership recommendations.</p></div>
+      <div class="card project"><div class="tag">Coaching • Cross-Functional Partnership</div><h3>QA Specialist Coaching Skills Training</h3><p>I partnered with QA leadership to design coaching-skills training around observation, monitoring, and actionable feedback to strengthen consistency in developmental coaching conversations.</p></div>
+      <div class="card project"><div class="tag">Localization • Compliance • Brand Voice</div><h3>Social Media Refresher Training</h3><p>I designed GCC-focused refresher learning around policy alignment, confidentiality, tone, dialect, and de-escalation, alongside Arabic localization work to support more market-appropriate learning experiences.</p></div>
+      <div class="card project"><div class="tag">Train-the-Trainer • Facilitation • QA</div><h3>TTT Onboarding for New Trainers</h3><p>I built a structured onboarding journey for new trainers around facilitation skills and QA calibration to strengthen trainer readiness and create more consistent delivery standards.</p></div>
+      <div class="card project"><div class="tag">Career Development • Certification</div><h3>Trainer Certification Initiative</h3><p>I launched a professional development initiative supporting Egypt-based trainers through the AUC Certified Professional Trainer program to strengthen facilitation capability and professional development.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="certifications" class="site-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">Certifications</div><h2>Certifications & professional learning</h2></div>
+      <p>A focused collection of credentials and learning completed across instructional design, L&D, LMS, adult learning, and training design.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card cert" style="min-height:130px"><h3>Learning & Development Certification</h3></div>
+<div class="card cert" style="min-height:130px"><h3>Instructional Design Certification</h3></div>
+<div class="card cert" style="min-height:130px"><h3>BITA Certified Trainer</h3></div>
+<div class="card cert" style="min-height:130px"><h3>eLearning Essentials: Instructional Design</h3></div>
+<div class="card cert" style="min-height:130px"><h3>How to Design and Deliver Training Programs</h3></div>
+<div class="card cert" style="min-height:130px"><h3>Foundations of Learning Management Systems (LMS)</h3></div>
+<div class="card cert" style="min-height:130px"><h3>Designing the Learner's Journey</h3></div>
+<div class="card cert" style="min-height:130px"><h3>Effectively Teaching Employees: The Basics of Adult Learning</h3></div>
+<div class="card cert" style="min-height:130px"><h3>Conducting a Company Training Needs Analysis</h3></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="about" class="site-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">Business Lens</div><h2>Learning design beyond the course</h2></div>
+      <p>I connect learning design with business performance, capability development, knowledge, quality, and the learner experience.</p>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <h3>Tools & Skills</h3>
+        <div class="chips">
+          <span class="chip">ADDIE</span><span class="chip">Learning Experience Design</span><span class="chip">TNA</span>
+          <span class="chip">Curriculum Architecture</span><span class="chip">Storyboarding</span><span class="chip">ILT / VILT / OJT</span>
+          <span class="chip">Articulate 360</span><span class="chip">Adobe Captivate</span><span class="chip">Camtasia</span>
+          <span class="chip">Seismic Learning</span><span class="chip">Sana Labs</span><span class="chip">Figma</span>
+          <span class="chip">SharePoint</span><span class="chip">Knowledge Management</span><span class="chip">Learning Analytics</span>
+          <span class="chip">Performance Consulting</span><span class="chip">AI-Enabled Learning</span><span class="chip">Kirkpatrick</span>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Leadership & Capability Development</h3>
+        <p style="color:#666">My experience also includes training leadership and people capability. As a Training Lead, I led a team of 30+ trainers across Egypt and Saudi Arabia, supported trainer performance and coaching, established quality standards, and helped launch training operations in Saudi Arabia.</p>
+        <div class="chips">
+          <span class="chip">Training Leadership</span><span class="chip">Team Management</span><span class="chip">Coaching</span>
+          <span class="chip">Capability Development</span><span class="chip">Stakeholder Management</span><span class="chip">Quality Standards</span>
+          <span class="chip">Performance Management</span><span class="chip">Change Management</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="site-section">
+  <div class="wrap">
+    <div class="panel" style="text-align:center;padding:42px 28px">
+      <div class="eyebrow">Let’s Connect</div>
+      <h2 style="margin-top:16px">Want to know more about my background?</h2>
+      <p style="max-width:720px;margin:0 auto 22px;color:#666">
+        For more details about my professional experience, the companies I’ve worked with, or to schedule an interview, feel free to reach out. I’d be happy to share more about my journey, responsibilities, and the learning solutions I’ve built.
+      </p>
+      <a class="pill primary" href="mailto:reemmaldeeb@gmail.com">reemmaldeeb@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div><strong style="color:var(--ink)">Reem Aldeeb</strong><br>Instructional Designer & Learning Experience Designer</div>
+    <div>reemmaldeeb@gmail.com • Cairo, Egypt</div>
+  </div>
+</footer>
+</body>
+</html>
