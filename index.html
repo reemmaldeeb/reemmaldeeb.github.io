@@ -3,220 +3,388 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Reem Aldeeb | Instructional Designer & Learning Experience Designer</title>
-<meta name="description" content="Portfolio of Reem Aldeeb — Instructional Designer and Learning Experience Designer.">
+<title>Reem Aldeeb | Instructional Design &amp; Learning Experience Design</title>
+<meta name="description" content="Portfolio of Reem Aldeeb: learning design, L&D, training and quality, CX and teaching. Take a seat in the classroom and see the projects on the projector.">
 <style>
 :root{
-  --ink:#111111; --muted:#666666; --paper:#f6f6f6; --card:#ffffff; --line:#dedede;
-  --accent:#7a1f3d; --accent-2:#9e3d5f; --soft:#f7ecef; --shadow:0 16px 40px rgba(24,33,47,.08);
+  --bg:#0c0a12; --bg-2:#13101d; --panel:#17131f; --panel-2:#1d1828; --line:rgba(255,255,255,.08);
+  --text:#f4f2f8; --muted:#a29db0; --violet:#8b5cf6; --violet-2:#a78bfa; --violet-soft:rgba(139,92,246,.14);
+  --screen:#f5f3fa; --screen-ink:#17131f; --radius:22px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  margin:0; position:relative; overflow-x:hidden;
-  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  color:var(--ink); background:linear-gradient(180deg,#fff 0%,#f8f8f8 52%,#eee 100%); line-height:1.6;
-}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
 .wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
-.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(255,255,255,.86);border-bottom:1px solid rgba(222,222,222,.92)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
-.brand{font-weight:800;letter-spacing:-.02em}.brand span{color:var(--accent)}
-.nav-links{display:flex;gap:20px;align-items:center;font-size:14px;color:#444}
-.nav-links a{padding:8px 0}.nav-links a:hover,.nav-links a.active{color:var(--accent)}
-.pill{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff}
-.pill.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
-.hero{padding:88px 0 58px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
-.eyebrow{display:inline-flex;color:var(--accent);background:var(--soft);padding:8px 12px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.02em}
-h1{font-size:clamp(48px,7vw,84px);line-height:.98;letter-spacing:-.055em;margin:20px 0 22px}
-h2{font-size:38px;letter-spacing:-.035em;margin:0 0 18px} h3{letter-spacing:-.02em}
-.lead{font-size:20px;color:#444;max-width:760px}
-.hero-card,.panel,.card{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px rgba(24,33,47,.05)}
-.hero-card{padding:28px}.panel{padding:28px}.card{padding:24px}
-.section{padding:68px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}
-.section-head p{max-width:620px;color:var(--muted);margin:0}
-.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.timeline{display:grid;gap:18px}
-.role{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;transition:.2s ease}
-.role:hover,.card:hover{border-color:var(--accent);background:#fbf4f6;box-shadow:0 18px 42px rgba(122,31,61,.14);transform:translateY(-3px)}
-.role-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:10px}
-.company{font-weight:800;color:var(--accent)} .date{color:#666;font-size:14px}
-.role h3{font-size:24px;margin:4px 0 10px}.role ul{margin:12px 0 0;padding-left:20px;color:#444}
-.role li{margin:7px 0}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
-.chip{padding:8px 11px;border-radius:999px;background:#f1f1f1;color:#444;font-size:13px}
-.cert{display:flex;flex-direction:column;justify-content:space-between;min-height:180px}
-.cert .issuer{color:var(--accent);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
-.cert h3{font-size:22px;margin:10px 0}
-.cert .meta{color:#666;font-size:14px}
-.project{cursor:pointer;transition:.2s ease}
-.project:hover{border-color:var(--accent);background:#fbf4f6;box-shadow:0 18px 42px rgba(122,31,61,.15);transform:translateY(-4px)}
-.project .tag{font-size:12px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.05em}
-.project h3{font-size:24px;margin:8px 0 10px}
-.project p{color:#666}
-.footer{padding:58px 0 76px;color:#666}.footer-inner{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.data-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(circle at 12% 18%,rgba(122,31,61,.055),transparent 24%),radial-gradient(circle at 84% 38%,rgba(122,31,61,.04),transparent 22%)}
-.data-bg svg{width:100%;height:100%;opacity:.58}
-.data-line{fill:none;stroke:#7a1f3d;stroke-width:1.15;stroke-dasharray:5 13;opacity:.17;animation:dataFlow 18s linear infinite}
-.data-line.slow{animation-duration:27s;opacity:.10}.data-line.fast{animation-duration:13s;opacity:.13}
-.data-node{fill:#7a1f3d;opacity:.16;animation:nodePulse 4.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes dataFlow{to{stroke-dashoffset:-360}}@keyframes nodePulse{0%,100%{opacity:.08;transform:scale(.8)}50%{opacity:.28;transform:scale(1.18)}}
-@media(prefers-reduced-motion:reduce){.data-line,.data-node{animation:none}.data-bg svg{opacity:.26}}
-@media(max-width:900px){.hero-grid,.grid-2,.grid-3{grid-template-columns:1fr}.nav-links{gap:12px}.nav-links a:not(.pill){display:none}}
-@media(max-width:560px){.wrap{width:min(100% - 24px,1180px)}h1{font-size:52px}.section-head{display:block}.section-head p{margin-top:10px}}
 
-section[id]{scroll-margin-top:92px}
-.site-section{padding:72px 0}
-.site-section + .site-section{border-top:1px solid rgba(222,222,222,.75)}
-.nav-links a.active-link{color:var(--accent)}
+/* ---------- floating nav ---------- */
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1060px,calc(100% - 24px));
+  display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 10px 9px 20px;border-radius:999px;
+  background:rgba(14,11,20,.78);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 10px 40px rgba(139,92,246,.18)}
+.brand{font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.brand i{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--violet),#c4b5fd);display:inline-block}
+.links{display:flex;align-items:center;gap:22px;font-size:14px;color:#cfcadb}
+.links a:hover{color:var(--violet-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;transition:.2s}
+.btn:hover{border-color:var(--violet);color:#fff}
+.btn.primary{background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:0 8px 26px rgba(139,92,246,.35)}
+.btn.primary:hover{background:#7c4dff}
+
+/* ---------- classroom ---------- */
+.classroom{position:relative;min-height:100vh;padding:112px 0 0;overflow:hidden;
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 30%,rgba(139,92,246,.20),transparent 70%),
+    linear-gradient(180deg,#0f0c17 0%,#120e1c 55%,#0b0910 100%)}
+/* back wall lines */
+.classroom::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,transparent 0 9%,rgba(255,255,255,.025) 9% 9.2%,transparent 9.2% 90.8%,rgba(255,255,255,.025) 90.8% 91%,transparent 91%),
+  linear-gradient(180deg,transparent 0 78%,rgba(255,255,255,.03) 78% 78.3%,transparent 78.3%);pointer-events:none}
+.beam{position:absolute;left:50%;top:-40px;width:min(1100px,120vw);height:70%;transform:translateX(-50%);pointer-events:none;
+  background:linear-gradient(180deg,rgba(196,181,253,.0) 0%,rgba(196,181,253,.10) 35%,rgba(255,255,255,.05) 100%);
+  clip-path:polygon(47% 0,53% 0,96% 100%,4% 100%);filter:blur(2px);animation:flicker 6s ease-in-out infinite}
+@keyframes flicker{0%,100%{opacity:.85}45%{opacity:1}50%{opacity:.78}55%{opacity:.95}}
+.projector{position:absolute;left:50%;top:-6px;transform:translateX(-50%);width:84px;height:26px;border-radius:0 0 14px 14px;background:#1e1929;border:1px solid var(--line);z-index:2}
+.projector::after{content:"";position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);width:16px;height:16px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#c4b5fd 40%,rgba(139,92,246,.2) 70%);box-shadow:0 0 30px 10px rgba(196,181,253,.45)}
+
+.class-intro{position:relative;z-index:3;text-align:center;margin:0 auto 18px;max-width:760px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--violet-soft);color:var(--violet-2);font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.class-intro h1{font-size:clamp(30px,4.2vw,50px);line-height:1.08;letter-spacing:-.04em;margin:14px 0 8px}
+.class-intro p{color:var(--muted);margin:0}
+
+.stage{position:relative;z-index:3;width:min(900px,calc((100vh - 420px) * 1.7778),calc(100% - 32px));min-width:min(560px,calc(100% - 32px));margin:0 auto}
+.screen-case{height:14px;border-radius:8px;background:linear-gradient(#2a2436,#1a1523);border:1px solid var(--line);margin:0 -14px}
+.screen{position:relative;aspect-ratio:16/9;container-type:inline-size;background:var(--screen);color:var(--screen-ink);margin:0 4px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.4),0 30px 120px rgba(167,139,250,.35),0 0 60px rgba(196,181,253,.25);overflow:hidden}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.0),rgba(60,40,110,.10) 100%)}
+.screen-pull{width:46px;height:12px;margin:0 auto;border-radius:0 0 10px 10px;background:#2a2436}
+
+.slide{position:absolute;inset:0;padding:5cqw 6cqw 7cqw;display:flex;flex-direction:column;justify-content:center;
+  opacity:0;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}
+.slide.on{opacity:1;transform:none;pointer-events:auto}
+.slide .s-tag{font-size:clamp(10px,1.45cqw,13px);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#6d28d9}
+.slide h2{font-size:clamp(18px,4.2cqw,40px);line-height:1.08;letter-spacing:-.035em;margin:8px 0 12px}
+.slide p{font-size:clamp(12px,1.95cqw,17px);color:#3d3650;margin:0;max-width:760px}
+.slide.title-slide{background:radial-gradient(circle at 85% 20%,rgba(139,92,246,.18),transparent 45%)}
+.slide.title-slide h2{font-size:clamp(26px,6.2cqw,58px)}
+.slide .dept-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.slide .dept-list span{font-size:clamp(10px,1.3vw,13px);padding:5px 11px;border-radius:999px;background:#ece7f8;color:#4c3a86;font-weight:600}
+.slide .s-foot{position:absolute;left:6cqw;right:6cqw;bottom:2.2cqw;display:flex;justify-content:space-between;font-size:clamp(9px,1.1vw,12px);color:#8a83a0}
+.slide .bar{position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(var(--violet),#c4b5fd)}
+
+.clicker{display:flex;align-items:center;justify-content:center;gap:14px;margin:16px 0 0;position:relative;z-index:5}
+.clicker button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.05);cursor:pointer;font-size:18px;transition:.2s}
+.clicker button:hover{border-color:var(--violet);background:var(--violet-soft)}
+.counter{font-size:13px;color:var(--muted);min-width:70px;text-align:center}
+
+.agenda{position:relative;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px auto 0;padding:0 16px}
+.agenda button{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(20,16,30,.85);backdrop-filter:blur(8px);font-size:14px;font-weight:600;color:#d8d3e4;cursor:pointer;transition:.2s}
+.agenda button:hover{border-color:var(--violet)}
+.agenda button[aria-selected="true"]{background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:0 6px 22px rgba(139,92,246,.4)}
+
+.audience{position:relative;z-index:4;margin-top:-10px;height:clamp(150px,22vw,260px);pointer-events:none}
+.audience svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%}
+.hint{position:absolute;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);font-size:12.5px;color:#8f89a0;display:flex;gap:8px;align-items:center;white-space:nowrap}
+.hint kbd{border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-family:inherit;font-size:11px;color:#c9c3d6}
+
+/* ---------- sections ---------- */
+.section{padding:96px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:30px}
+.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;line-height:1.1;margin:12px 0 0}
+.section-head p{color:var(--muted);max-width:520px;margin:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.2s}
+.card:hover{border-color:rgba(139,92,246,.5);box-shadow:0 18px 50px rgba(139,92,246,.12);transform:translateY(-2px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.dept-card{cursor:pointer;text-align:left;width:100%;color:inherit;font:inherit}
+.dept-card .num{font-size:13px;color:var(--violet-2);font-weight:700}
+.dept-card h3{margin:8px 0 6px;font-size:19px;letter-spacing:-.02em}
+.dept-card p{margin:0;color:var(--muted);font-size:14px}
+.dept-card .count{display:inline-block;margin-top:14px;font-size:12px;color:#c9c3d6;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.stat b{display:block;font-size:34px;letter-spacing:-.04em;line-height:1.1;background:linear-gradient(90deg,#fff,var(--violet-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#d6d1e2;font-size:13px}
+.cert .issuer{color:var(--violet-2);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.cert h3{font-size:18px;margin:8px 0 0;letter-spacing:-.01em}
+.contact{text-align:center;padding:56px 28px;background:radial-gradient(ellipse at 50% 0%,rgba(139,92,246,.22),transparent 60%),var(--panel)}
+.contact h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.04em;margin:14px 0 10px}
+.contact p{color:var(--muted);max-width:640px;margin:0 auto 24px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+footer{padding:36px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:980px){.grid-5{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.links a.hide-sm{display:none}.grid-2,.grid-3,.grid-5{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:10px}
+  .hint{display:none}.screen{aspect-ratio:3/4}.slide{padding:22px 20px 40px}.slide .s-foot{bottom:12px;left:20px;right:20px}.slide p{font-size:14px}.slide h2{font-size:22px}.slide.title-slide h2{font-size:32px}.stage{width:calc(100% - 28px);min-width:0}}
+@media(prefers-reduced-motion:reduce){.beam{animation:none}.slide{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="data-bg" aria-hidden="true">
-<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
-<path class="data-line" d="M-80 170 C210 70 330 290 610 190 S1030 70 1520 210"/>
-<path class="data-line slow" d="M-100 520 C190 350 390 610 690 470 S1110 330 1540 520"/>
-<path class="data-line fast" d="M20 800 C250 650 450 810 720 680 S1110 570 1480 700"/>
-<path class="data-line slow" d="M210 -50 C150 210 410 270 350 520 S430 800 610 970"/>
-<path class="data-line" d="M1120 -80 C990 190 1230 320 1080 540 S1050 790 1310 980"/>
-<circle class="data-node" cx="120" cy="150" r="4"/><circle class="data-node" cx="360" cy="220" r="5"/>
-<circle class="data-node" cx="650" cy="180" r="4"/><circle class="data-node" cx="970" cy="130" r="5"/>
-<circle class="data-node" cx="1280" cy="170" r="4"/><circle class="data-node" cx="210" cy="470" r="4"/>
-<circle class="data-node" cx="590" cy="500" r="5"/><circle class="data-node" cx="900" cy="430" r="4"/>
-<circle class="data-node" cx="1230" cy="470" r="5"/><circle class="data-node" cx="310" cy="740" r="4"/>
-<circle class="data-node" cx="760" cy="670" r="5"/><circle class="data-node" cx="1160" cy="640" r="4"/>
-</svg>
-</div>
-<nav class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#home">Reem <span>Aldeeb</span></a>
-    <div class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#about">About</a>
-      <a class="pill" href="mailto:reemmaldeeb@gmail.com">Contact</a>
-    </div>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top"><i aria-hidden="true"></i>Reem Aldeeb</a>
+  <div class="links">
+    <a class="hide-sm" href="#classroom">Classroom</a>
+    <a class="hide-sm" href="#departments">Departments</a>
+    <a class="hide-sm" href="#about">About</a>
+    <a class="hide-sm" href="#certifications">Certifications</a>
+    <a class="btn hide-sm" href="https://www.linkedin.com/in/reemaldeeb" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn primary" href="#contact">Contact</a>
   </div>
 </nav>
 
-<main>
-<section id="home" class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow">Instructional Design • LXD • Learning Strategy</div>
-      <h1>I design solutions that turn learning into a journey of growth, clarity, and performance.</h1>
-      <p class="lead">I create learning experiences that help people understand, practice, and apply what matters. My work combines instructional design, learning experience design, knowledge management, analytics, and performance consulting to turn business needs into practical learning journeys.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
-        <a class="pill primary" href="#work">View my work</a>
-        <a class="pill" href="#contact">Let’s connect</a>
-      </div>
+<main id="top">
+<section class="classroom" id="classroom" aria-label="Project classroom">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="projector" aria-hidden="true"></div>
+
+  <div class="class-intro wrap">
+    <span class="eyebrow">Take a seat · Class is in session</span>
+    <h1>Welcome to my classroom.</h1>
+    <p>Pick a department below, then click through the projects on the projector.</p>
+  </div>
+
+  <div class="stage">
+    <div class="screen-case" aria-hidden="true"></div>
+    <div class="screen" id="screen" role="region" aria-roledescription="slideshow" aria-label="Projects" aria-live="polite"></div>
+    <div class="screen-pull" aria-hidden="true"></div>
+  </div>
+
+  <div class="clicker">
+    <button id="prev" aria-label="Previous slide">&#8592;</button>
+    <span class="counter" id="counter">1 / 1</span>
+    <button id="next" aria-label="Next slide">&#8594;</button>
+  </div>
+
+  <div class="agenda" id="agenda" role="tablist" aria-label="Departments"></div>
+
+  <div class="audience" aria-hidden="true"><svg id="audience" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1440 260"></svg></div>
+  <div class="hint" aria-hidden="true">Use <kbd>&#8592;</kbd> <kbd>&#8594;</kbd> to change slides</div>
+</section>
+
+<section class="section" id="departments">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="eyebrow">Departments</span><h2>Where my work lives</h2></div>
+      <p>Five areas of work, from the classroom to global learning. Choose one to put its projects on the projector.</p>
     </div>
-    <div class="hero-card">
-      <div class="eyebrow">Portfolio</div>
-      <h3 style="font-size:26px">Instructional design with a business lens</h3>
-      <p style="color:#666">Explore case studies, certifications, tools, and the design approach behind my work.</p>
-      <div class="chips"><span class="chip">ADDIE</span><span class="chip">LXD</span><span class="chip">Learning Analytics</span><span class="chip">AI-enabled Learning</span></div>
-    </div>
+    <div class="grid-5" id="deptGrid"></div>
   </div>
 </section>
 
-
-
-<section id="work" class="site-section">
+<section class="section" id="about">
   <div class="wrap">
     <div class="section-head">
-      <div><div class="eyebrow">Selected Work</div><h2>Learning solutions & case studies</h2></div>
-      <p>A selection of learning, performance, knowledge, and capability solutions I have designed and supported.</p>
+      <div><span class="eyebrow">About</span><h2>Learning design with a business lens</h2></div>
+      <p>I turn business needs into learning that changes performance, combining instructional design, learning experience design, knowledge management and learning analytics.</p>
     </div>
     <div class="grid-2">
-      <div class="card project"><div class="tag">Simulation • Knowledge Management</div><h3>Knowledge Base Navigation Training</h3><p>I designed simulation-based knowledge-base training using realistic search scenarios and repeated hands-on practice to build learner confidence, independence, and faster information retrieval.</p></div>
-      <div class="card project"><div class="tag">AI • QA • Capability Building</div><h3>AI Agent Quality Auditing & QA Enablement</h3><p>I worked on AI-response quality auditing and designed learning for QA reviewers around tone, personalization, and knowledge accuracy to build a more consistent AI-evaluation capability across the team.</p></div>
-      <div class="card project"><div class="tag">Onboarding • Curriculum • Figma</div><h3>HR New-Hire Induction Program</h3><p>I designed a structured first-day induction journey covering culture, policy, salary cycle, escalation paths, and product foundations to create a more consistent and engaging onboarding experience.</p></div>
-      <div class="card project"><div class="tag">LXD • Knowledge Transfer • Succession</div><h3>Trainer-to-Trainer Knowledge Transfer</h3><p>I transformed trainer-held knowledge into a sequenced learning journey and coached another trainer through content mastery and delivery to strengthen knowledge continuity and trainer readiness.</p></div>
-      <div class="card project"><div class="tag">Role Design • Coaching • ILT</div><h3>SME Onboarding & Role-Readiness Training</h3><p>I designed SME role-readiness training covering role clarity, coaching, communication, support etiquette, and scenario practice to create a more consistent standard for supporting learners during nesting.</p></div>
-      <div class="card project"><div class="tag">Analytics • Performance Consulting</div><h3>Training Performance Analytics & Reporting</h3><p>I built training analytics and reporting across productivity, quality, and learning outcomes to turn performance data into targeted learning interventions and leadership recommendations.</p></div>
-      <div class="card project"><div class="tag">Coaching • Cross-Functional Partnership</div><h3>QA Specialist Coaching Skills Training</h3><p>I partnered with QA leadership to design coaching-skills training around observation, monitoring, and actionable feedback to strengthen consistency in developmental coaching conversations.</p></div>
-      <div class="card project"><div class="tag">Localization • Compliance • Brand Voice</div><h3>Social Media Refresher Training</h3><p>I designed GCC-focused refresher learning around policy alignment, confidentiality, tone, dialect, and de-escalation, alongside Arabic localization work to support more market-appropriate learning experiences.</p></div>
-      <div class="card project"><div class="tag">Train-the-Trainer • Facilitation • QA</div><h3>TTT Onboarding for New Trainers</h3><p>I built a structured onboarding journey for new trainers around facilitation skills and QA calibration to strengthen trainer readiness and create more consistent delivery standards.</p></div>
-      <div class="card project"><div class="tag">Career Development • Certification</div><h3>Trainer Certification Initiative</h3><p>I launched a professional development initiative supporting Egypt-based trainers through the AUC Certified Professional Trainer program to strengthen facilitation capability and professional development.</p></div>
+      <div class="card">
+        <h3 style="margin:0">Tools &amp; skills</h3>
+        <div class="chips">
+          <span class="chip">ADDIE</span><span class="chip">Learning Experience Design</span><span class="chip">Training Needs Analysis</span>
+          <span class="chip">Curriculum Architecture</span><span class="chip">Storyboarding</span><span class="chip">ILT / VILT / OJT</span>
+          <span class="chip">Accessibility (ADA, 508, OSCQR)</span><span class="chip">Kirkpatrick</span><span class="chip">Learning Analytics</span>
+          <span class="chip">Knowledge Management</span><span class="chip">AI-Enabled Learning</span><span class="chip">Performance Consulting</span>
+          <span class="chip">Articulate 360</span><span class="chip">Adobe Captivate</span><span class="chip">Camtasia</span>
+          <span class="chip">Seismic Learning</span><span class="chip">Brightspace</span><span class="chip">Moodle</span><span class="chip">Figma</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0">Leadership &amp; capability</h3>
+        <p style="color:var(--muted);margin:12px 0 0">I have led a team of 30+ trainers across Egypt and Saudi Arabia, coached trainers, set quality standards and helped launch training operations in Saudi Arabia.</p>
+        <div class="chips">
+          <span class="chip">Training Leadership</span><span class="chip">Coaching</span><span class="chip">Stakeholder Management</span>
+          <span class="chip">Quality Standards</span><span class="chip">Change Management</span>
+        </div>
+        <p style="color:var(--muted);margin:16px 0 0"><strong style="color:var(--text)">Languages:</strong> Arabic (native) · English (fluent) · French (elementary)</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="card stat"><b>4+</b><span>years in learning &amp; development</span></div>
+      <div class="card stat"><b>30+</b><span>trainers led across Egypt &amp; KSA</span></div>
+      <div class="card stat"><b>5</b><span>departments, from teaching to global L&amp;D</span></div>
+      <div class="card stat"><b>1st</b><span>in cohort, Cairo University</span></div>
     </div>
   </div>
 </section>
 
-
-<section id="certifications" class="site-section">
+<section class="section" id="certifications">
   <div class="wrap">
     <div class="section-head">
-      <div><div class="eyebrow">Certifications</div><h2>Certifications & professional learning</h2></div>
-      <p>A focused collection of credentials and learning completed across instructional design, L&D, LMS, adult learning, and training design.</p>
+      <div><span class="eyebrow">Education &amp; Certifications</span><h2>Credentials</h2></div>
+      <p>BA in English Language &amp; Literature, Cairo University: Very Good with Honours, ranked 1st in cohort, program taught in English.</p>
     </div>
     <div class="grid-3">
-      <div class="card cert" style="min-height:130px"><h3>Learning & Development Certification</h3></div>
-<div class="card cert" style="min-height:130px"><h3>Instructional Design Certification</h3></div>
-<div class="card cert" style="min-height:130px"><h3>BITA Certified Trainer</h3></div>
-<div class="card cert" style="min-height:130px"><h3>eLearning Essentials: Instructional Design</h3></div>
-<div class="card cert" style="min-height:130px"><h3>How to Design and Deliver Training Programs</h3></div>
-<div class="card cert" style="min-height:130px"><h3>Foundations of Learning Management Systems (LMS)</h3></div>
-<div class="card cert" style="min-height:130px"><h3>Designing the Learner's Journey</h3></div>
-<div class="card cert" style="min-height:130px"><h3>Effectively Teaching Employees: The Basics of Adult Learning</h3></div>
-<div class="card cert" style="min-height:130px"><h3>Conducting a Company Training Needs Analysis</h3></div>
+      <div class="card cert"><span class="issuer">HRCI</span><h3>Learning &amp; Development Certification</h3></div>
+      <div class="card cert"><span class="issuer">NASBA</span><h3>Instructional Design Certification</h3></div>
+      <div class="card cert"><span class="issuer">BITA</span><h3>Certified Professional Trainer</h3></div>
+      <div class="card cert"><span class="issuer">Professional learning</span><h3>eLearning Essentials: Instructional Design</h3></div>
+      <div class="card cert"><span class="issuer">Professional learning</span><h3>How to Design and Deliver Training Programs</h3></div>
+      <div class="card cert"><span class="issuer">Professional learning</span><h3>Foundations of Learning Management Systems (LMS)</h3></div>
+      <div class="card cert"><span class="issuer">Professional learning</span><h3>Designing the Learner's Journey</h3></div>
+      <div class="card cert"><span class="issuer">Professional learning</span><h3>Effectively Teaching Employees: The Basics of Adult Learning</h3></div>
+      <div class="card cert"><span class="issuer">Professional learning</span><h3>Conducting a Company Training Needs Analysis</h3></div>
     </div>
   </div>
 </section>
 
-
-<section id="about" class="site-section">
+<section class="section" id="contact">
   <div class="wrap">
-    <div class="section-head">
-      <div><div class="eyebrow">Business Lens</div><h2>Learning design beyond the course</h2></div>
-      <p>I connect learning design with business performance, capability development, knowledge, quality, and the learner experience.</p>
-    </div>
-    <div class="grid-2">
-      <div class="panel">
-        <h3>Tools & Skills</h3>
-        <div class="chips">
-          <span class="chip">ADDIE</span><span class="chip">Learning Experience Design</span><span class="chip">TNA</span>
-          <span class="chip">Curriculum Architecture</span><span class="chip">Storyboarding</span><span class="chip">ILT / VILT / OJT</span>
-          <span class="chip">Articulate 360</span><span class="chip">Adobe Captivate</span><span class="chip">Camtasia</span>
-          <span class="chip">Seismic Learning</span><span class="chip">Sana Labs</span><span class="chip">Figma</span>
-          <span class="chip">SharePoint</span><span class="chip">Knowledge Management</span><span class="chip">Learning Analytics</span>
-          <span class="chip">Performance Consulting</span><span class="chip">AI-Enabled Learning</span><span class="chip">Kirkpatrick</span>
-        </div>
-      </div>
-      <div class="panel">
-        <h3>Leadership & Capability Development</h3>
-        <p style="color:#666">My experience also includes training leadership and people capability. As a Training Lead, I led a team of 30+ trainers across Egypt and Saudi Arabia, supported trainer performance and coaching, established quality standards, and helped launch training operations in Saudi Arabia.</p>
-        <div class="chips">
-          <span class="chip">Training Leadership</span><span class="chip">Team Management</span><span class="chip">Coaching</span>
-          <span class="chip">Capability Development</span><span class="chip">Stakeholder Management</span><span class="chip">Quality Standards</span>
-          <span class="chip">Performance Management</span><span class="chip">Change Management</span>
-        </div>
+    <div class="card contact">
+      <span class="eyebrow">Class dismissed</span>
+      <h2>Let's design something people actually learn from.</h2>
+      <p>I'm open to instructional design, learning experience design and L&amp;D roles, as well as consulting projects. Reach out to schedule a conversation.</p>
+      <div class="row">
+        <a class="btn primary" href="mailto:reemmaldeeb@gmail.com">reemmaldeeb@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/reemaldeeb" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="tel:+201204687565">+20 120 468 7565</a>
       </div>
     </div>
   </div>
 </section>
-
-<section id="contact" class="site-section">
-  <div class="wrap">
-    <div class="panel" style="text-align:center;padding:42px 28px">
-      <div class="eyebrow">Let’s Connect</div>
-      <h2 style="margin-top:16px">Want to know more about my background?</h2>
-      <p style="max-width:720px;margin:0 auto 22px;color:#666">
-        For more details about my professional experience, the companies I’ve worked with, or to schedule an interview, feel free to reach out. I’d be happy to share more about my journey, responsibilities, and the learning solutions I’ve built.
-      </p>
-      <a class="pill primary" href="mailto:reemmaldeeb@gmail.com">reemmaldeeb@gmail.com</a>
-    </div>
-  </div>
-</section>
-
 </main>
 
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <div><strong style="color:var(--ink)">Reem Aldeeb</strong><br>Instructional Designer & Learning Experience Designer</div>
-    <div>reemmaldeeb@gmail.com • Cairo, Egypt</div>
-  </div>
-</footer>
+<footer><div class="wrap"><div><strong style="color:var(--text)">Reem Aldeeb</strong> · Instructional Design &amp; Learning Experience Design</div><div>Cairo, Egypt · <a href="tel:+201204687565">+20 120 468 7565</a> · <a href="mailto:reemmaldeeb@gmail.com">reemmaldeeb@gmail.com</a> · <a href="https://www.linkedin.com/in/reemaldeeb" target="_blank" rel="noopener">LinkedIn</a></div></div></footer>
+
+<script>
+const departments = [
+  { id:"welcome", name:"Welcome", intro:null, projects:[] },
+  { id:"ld", name:"Learning Design",
+    intro:"Designing accessible, outcome-driven courses: syllabi, learning outcomes, curriculum maps and assessments, reviewed against accessibility and quality standards.",
+    projects:[
+      { tag:"Higher Education • Accessibility • QA", title:"Accessible Online Course Development",
+        text:"I lead end-to-end development of online courses with subject matter experts and department chairs, from syllabi and learning outcomes to curriculum maps and assessments. Every course is reviewed for copyright, ADA and Section 508 compliance, and I standardized the content review workflow with checklists and editorial processes to reduce revision cycles." },
+      { tag:"Higher Education • Curriculum Design • Project Management", title:"Project Management Course for University Students",
+        text:"I designed a project management course for university students that walks them through the full project lifecycle: initiation, scope, scheduling, risk, stakeholder communication and closure. Learning outcomes are aligned to every assessment, real-world case studies anchor each module, and a team project lets students plan and run a project from start to finish." }
+    ]},
+  { id:"lnd", name:"L&D",
+    intro:"Building learning programs and knowledge systems for global teams, from cultural intelligence and technical courses to LMS optimization and company-wide knowledge initiatives.",
+    projects:[
+      { tag:"Cultural Intelligence • Global Collaboration • Communication", title:"Cultural Intelligence for Global Teams",
+        text:"I designed a cultural intelligence (CQ) training for global companies, so employees working across countries can collaborate with confidence. It explores how culture shapes communication, feedback, decision-making and attitudes to time, and how body language, gestures and meeting etiquette differ from country to country. Through realistic scenarios, from virtual meetings to cross-border projects, learners practise reading cultural cues, avoiding common misunderstandings and adapting their style so meetings and teamwork run smoothly across cultures." },
+      { tag:"ERP • Technical Training • Consultant Enablement", title:"NetSuite System Course for Consultants",
+        text:"I developed an Oracle NetSuite course for consultants that breaks a complex ERP system into progressive modules: navigation, core records and transactions, configuration and client scenarios. Hands-on practice tasks and knowledge checks after each module help new consultants build confidence with the system and apply it to real client needs." },
+      { tag:"Global L&D • LMS • Knowledge Management", title:"Global Learning & Knowledge Programs",
+        text:"I led employee learning programs and company-wide knowledge initiatives for a global team, optimized the Seismic Learning LMS for content quality and user experience, and used learner evaluations and assessments to drive continuous improvement." }
+    ]},
+  { id:"tq", name:"Training & Quality",
+    intro:"Leading training for a team of 30+ trainers across Egypt and Saudi Arabia, and connecting every program to quality, CSAT and performance data.",
+    projects:[
+      { tag:"AI • QA • Capability Building", title:"AI Agent Quality Auditing & QA Enablement",
+        text:"I worked on AI-response quality auditing and designed learning for QA reviewers around tone, personalization and knowledge accuracy, building a more consistent AI-evaluation capability across the team." },
+      { tag:"Simulation • Knowledge Management", title:"Knowledge Base Navigation Training",
+        text:"I designed simulation-based knowledge-base training using realistic search scenarios and repeated hands-on practice to build learner confidence, independence and faster information retrieval." },
+      { tag:"Onboarding • Curriculum • Figma", title:"HR New-Hire Induction Program",
+        text:"I designed a structured first-day induction journey covering culture, policy, salary cycle, escalation paths and product foundations, creating a more consistent and engaging onboarding experience." },
+      { tag:"LXD • Knowledge Transfer • Succession", title:"Trainer-to-Trainer Knowledge Transfer",
+        text:"I turned trainer-held knowledge into a sequenced learning journey and coached another trainer through content mastery and delivery, strengthening knowledge continuity and trainer readiness." },
+      { tag:"Role Design • Coaching • ILT", title:"SME Onboarding & Role-Readiness Training",
+        text:"I designed SME role-readiness training covering role clarity, coaching, communication, support etiquette and scenario practice, creating a consistent standard for supporting learners during nesting." },
+      { tag:"Analytics • Performance Consulting", title:"Training Performance Analytics & Reporting",
+        text:"I built training analytics and reporting across productivity, quality and learning outcomes, turning performance data into targeted learning interventions and leadership recommendations." },
+      { tag:"Coaching • Cross-Functional Partnership", title:"QA Specialist Coaching Skills Training",
+        text:"I partnered with QA leadership to design coaching-skills training around observation, monitoring and actionable feedback, strengthening consistency in developmental coaching conversations." },
+      { tag:"Train-the-Trainer • Facilitation • QA", title:"TTT Onboarding for New Trainers",
+        text:"I built a structured onboarding journey for new trainers around facilitation skills and QA calibration, strengthening trainer readiness and creating more consistent delivery standards." },
+      { tag:"Career Development • Certification", title:"Trainer Certification Initiative",
+        text:"I launched a professional development initiative supporting Egypt-based trainers through the AUC Certified Professional Trainer program to strengthen facilitation capability." }
+    ]},
+  { id:"cx", name:"CX Team",
+    intro:"Frontline experience supporting customers across chat, email and phone: the foundation for training that reflects real customer conversations.",
+    projects:[
+      { tag:"Localization • Compliance • Brand Voice", title:"Social Media Refresher Training",
+        text:"I designed GCC-focused refresher learning for customer-facing social media teams around policy alignment, confidentiality, tone, dialect and de-escalation, alongside Arabic localization work for more market-appropriate learning experiences." }
+    ]},
+  { id:"teach", name:"Teaching",
+    intro:"Where it all started: teaching English with differentiated instruction, inclusive activities that build critical thinking, and drama and reading programs that got students participating.",
+    projects:[]}
+];
+
+const screen = document.getElementById('screen');
+const agenda = document.getElementById('agenda');
+const counter = document.getElementById('counter');
+let dept = 0, idx = 0, slides = [];
+
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function buildSlides(d){
+  const D = departments[d];
+  if (D.id === 'welcome') {
+    return [`<div class="slide title-slide"><div class="bar"></div><span class="s-tag">Portfolio · Lesson 1</span>
+      <h2>Reem Aldeeb</h2><p>Instructional Design &amp; Learning Experience Design. I turn business needs into learning that changes performance.</p>
+      <div class="dept-list">${departments.slice(1).map(x=>`<span>${esc(x.name)}</span>`).join('')}</div>
+      <div class="s-foot"><span>Choose a department below</span><span>reemmaldeeb.github.io</span></div></div>`];
+  }
+  const out = [`<div class="slide title-slide"><div class="bar"></div><span class="s-tag">Department</span><h2>${esc(D.name)}</h2><p>${esc(D.intro)}</p>
+    <div class="s-foot"><span>${D.projects.length ? D.projects.length + ' project' + (D.projects.length>1?'s':'') + ' →' : 'Reem Aldeeb'}</span><span>${esc(D.name)}</span></div></div>`];
+  D.projects.forEach((p,i)=>out.push(`<div class="slide"><div class="bar"></div><span class="s-tag">${esc(p.tag)}</span><h2>${esc(p.title)}</h2><p>${esc(p.text)}</p>
+    <div class="s-foot"><span>${esc(D.name)}</span><span>Project ${i+1} of ${D.projects.length}</span></div></div>`));
+  return out;
+}
+function render(){
+  screen.innerHTML = buildSlides(dept).join('');
+  slides = [...screen.querySelectorAll('.slide')];
+  show(0);
+  [...agenda.children].forEach((b,i)=>b.setAttribute('aria-selected', i===dept));
+}
+function show(i){
+  idx = (i + slides.length) % slides.length;
+  slides.forEach((s,k)=>s.classList.toggle('on', k===idx));
+  counter.textContent = `${idx+1} / ${slides.length}`;
+}
+function go(d, scroll){ dept = d; render(); if (scroll) document.getElementById('classroom').scrollIntoView({behavior:'smooth'}); }
+
+departments.forEach((d,i)=>{
+  const b = document.createElement('button');
+  b.textContent = d.name; b.setAttribute('role','tab');
+  b.addEventListener('click',()=>go(i,false));
+  agenda.appendChild(b);
+});
+document.getElementById('prev').onclick = ()=>show(idx-1);
+document.getElementById('next').onclick = ()=>show(idx+1);
+document.addEventListener('keydown',e=>{
+  if (e.target.closest('input,textarea')) return;
+  const r = document.getElementById('classroom').getBoundingClientRect();
+  if (r.bottom < 0 || r.top > innerHeight) return;
+  if (e.key==='ArrowRight') show(idx+1);
+  if (e.key==='ArrowLeft') show(idx-1);
+});
+let tx=null; screen.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+screen.addEventListener('touchend',e=>{ if(tx===null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) show(idx+(dx<0?1:-1)); tx=null; });
+
+const grid = document.getElementById('deptGrid');
+departments.slice(1).forEach((d,i)=>{
+  const b = document.createElement('button');
+  b.className = 'card dept-card';
+  b.innerHTML = `<span class="num">0${i+1}</span><h3>${esc(d.name)}</h3><p>${esc(d.intro)}</p><span class="count">${d.projects.length ? d.projects.length+' on the projector' : 'Intro slide'}</span>`;
+  b.addEventListener('click',()=>go(i+1,true));
+  grid.appendChild(b);
+});
+
+/* audience silhouettes: rows get bigger and darker as they get closer to you */
+(function(){
+  const svg = document.getElementById('audience'); const NS='http://www.w3.org/2000/svg';
+  const rows=[{y:120,s:.55,n:15,c:'#211b2e'},{y:175,s:.8,n:11,c:'#1a1524'},{y:250,s:1.15,n:8,c:'#120e19'}];
+  let seed=7; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+  rows.forEach((r,ri)=>{
+    const gap=1440/r.n;
+    for(let k=0;k<r.n;k++){
+      const x=gap*k+gap/2+(ri%2?gap/2:0)-(ri%2?gap/2:0)*0+(rnd()-.5)*gap*.25;
+      const s=r.s*(0.9+rnd()*.2); const g=document.createElementNS(NS,'g');
+      g.setAttribute('transform',`translate(${x.toFixed(1)},${r.y}) scale(${s.toFixed(3)})`);
+      g.innerHTML=`<rect x="-62" y="-40" width="124" height="120" rx="18" fill="${r.c}" opacity=".9"/>
+        <path d="M-70 80 C-70 10 -40 -6 0 -6 C40 -6 70 10 70 80 Z" fill="${r.c}"/>
+        <ellipse cx="0" cy="-42" rx="${(26+rnd()*6).toFixed(1)}" ry="31" fill="${r.c}"/>
+        <path d="M-24 -66 C-10 -78 12 -78 24 -66" stroke="rgba(196,181,253,.28)" stroke-width="2" fill="none"/>`;
+      svg.appendChild(g);
+    }
+  });
+})();
+
+render();
+</script>
 </body>
 </html>
